@@ -1,0 +1,12 @@
+com/example/studentapi/exception/ApiError.class
+com/example/studentapi/model/Student.class
+com/example/studentapi/exception/ApiError$FieldValidationError.class
+com/example/studentapi/controller/StudentController.class
+com/example/studentapi/repository/StudentRepository.class
+com/example/studentapi/exception/StudentNotFoundException.class
+com/example/studentapi/service/StudentService.class
+com/example/studentapi/dto/StudentRequest.class
+com/example/studentapi/exception/DuplicateEmailException.class
+com/example/studentapi/repository/InMemoryStudentRepository.class
+com/example/studentapi/exception/GlobalExceptionHandler.class
+com/example/studentapi/StudentApiApplication.class

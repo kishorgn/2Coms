@@ -1,0 +1,11 @@
+/workspace/student-api/src/main/java/com/example/studentapi/StudentApiApplication.java
+/workspace/student-api/src/main/java/com/example/studentapi/controller/StudentController.java
+/workspace/student-api/src/main/java/com/example/studentapi/dto/StudentRequest.java
+/workspace/student-api/src/main/java/com/example/studentapi/exception/ApiError.java
+/workspace/student-api/src/main/java/com/example/studentapi/exception/DuplicateEmailException.java
+/workspace/student-api/src/main/java/com/example/studentapi/exception/GlobalExceptionHandler.java
+/workspace/student-api/src/main/java/com/example/studentapi/exception/StudentNotFoundException.java
+/workspace/student-api/src/main/java/com/example/studentapi/model/Student.java
+/workspace/student-api/src/main/java/com/example/studentapi/repository/InMemoryStudentRepository.java
+/workspace/student-api/src/main/java/com/example/studentapi/repository/StudentRepository.java
+/workspace/student-api/src/main/java/com/example/studentapi/service/StudentService.java
